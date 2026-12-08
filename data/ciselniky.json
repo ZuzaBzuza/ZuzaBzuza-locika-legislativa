@@ -1,0 +1,45 @@
+{
+  "sluzby": [
+    { "id": "poradna", "nazev": "Poradna a krizové poradenství", "popis": "Poradenství a krizová pomoc dětem, rodičům i odborníkům v situacích násilí v blízkých vztazích." },
+    { "id": "chat", "nazev": "Chat Dětství bez násilí", "popis": "Online krizová pomoc pro děti a mladé do 26 let." },
+    { "id": "ppi", "nazev": "Právní informace dětem obětem (PPI)", "popis": "Informace dětem obětem o jejich právech a průběhu trestního řízení (zákon o obětech, trestní řád)." },
+    { "id": "dac", "nazev": "Dětské advokační centrum", "popis": "Provázení dětí trestním řízením, trauma-informovaný výslech, multioborová spolupráce s policií a OSPOD." },
+    { "id": "rodice", "nazev": "Programy a poradenství pro rodiče", "popis": "Podpora nenásilných rodičů, program Výchova s hranicemi a bez trestů." },
+    { "id": "prevence", "nazev": "Prevence, školy a vzdělávání", "popis": "Škola – místo bezpečí, Bubnovačka, školení pro odborníky a školy." },
+    { "id": "systemova", "nazev": "Systémová advokacie (KOS, Iniciativa Dětství bez násilí)", "popis": "Meziresortní spolupráce a prosazování legislativních změn." },
+    { "id": "zadna", "nazev": "Netýká se přímo žádné služby", "popis": "Relevantní pro ochranu dětí obecně." }
+  ],
+  "zakony": [
+    { "id": "tz", "nazev": "Trestní zákoník (40/2009 Sb.)" },
+    { "id": "tr", "nazev": "Trestní řád (141/1961 Sb.)" },
+    { "id": "obeti", "nazev": "Zákon o obětech trestných činů (45/2013 Sb.)" },
+    { "id": "spod", "nazev": "Zákon o sociálně-právní ochraně dětí (359/1999 Sb.)" },
+    { "id": "oz", "nazev": "Občanský zákoník – rodinné právo (89/2012 Sb.)" },
+    { "id": "zrs", "nazev": "Zákon o zvláštních řízeních soudních (292/2013 Sb.)" },
+    { "id": "rejstrik", "nazev": "Rejstřík trestů / dětský certifikát (269/1994 Sb.)" },
+    { "id": "socsluzby", "nazev": "Zákon o sociálních službách (108/2006 Sb.)" },
+    { "id": "policie", "nazev": "Zákon o policii / vykázání (273/2008 Sb.)" },
+    { "id": "mladez", "nazev": "Soudnictví ve věcech mládeže (218/2003 Sb.)" },
+    { "id": "skolsky", "nazev": "Školský zákon (561/2004 Sb.)" },
+    { "id": "ohrozene", "nazev": "Reforma péče o ohrožené děti" },
+    { "id": "eu", "nazev": "Legislativa EU" },
+    { "id": "jine", "nazev": "Jiné předpisy" }
+  ],
+  "faze": [
+    "připomínkové řízení",
+    "vláda",
+    "čeká na stanovisko vlády",
+    "čeká na 1. čtení",
+    "výbory (po 1. čtení)",
+    "2. čtení",
+    "3. čtení",
+    "schváleno Sněmovnou",
+    "Senát",
+    "prezident",
+    "vyhlášeno – čeká na účinnost",
+    "účinné",
+    "zamítnuto / vzato zpět"
+  ],
+  "postoje": ["podporujeme", "neutrální", "jsme proti", "připomínkujeme"],
+  "priority": ["vysoká", "střední", "nízká"]
+}

@@ -1,0 +1,17 @@
+{
+  "tydny": [
+    {
+      "datum": "2026-12-08",
+      "obdobi": "První přehled (stav k 8. 12. 2026)",
+      "uvod": "První verze sledovače. Prošli jsme otevřené návrhy ve Sněmovně (10. volební období). Připomínková řízení v ODOK budou doplněna, viz poznámka níže.",
+      "polozky": [
+        { "id": "pst-10-115", "typ": "zmena", "text": "**Sněmovna 4. 12. 2026 schválila tisk 115** (zanedbání povinné výživy). Byla k němu podána řada PN k dětskému certifikátu a k promlčení sexuálních trestných činů na dětech. Které prošly, ověříme po zveřejnění usnesení č. 393. Návrh jde do Senátu." },
+        { "id": "pst-10-216", "typ": "pozor", "text": "**3. čtení tisku 216 je možné od 9. 12. 2026.** Rozhoduje se o PN k dětskému certifikátu: ověřitelné výpisy (Válková) vs. povinně ověřitelné výpisy i pro stávající pracovníky (Urbanová). Ústavně-právní výbor PN projedná 10. 12." },
+        { "id": "pst-10-342", "typ": "pozor", "text": "**Vládní novela OZ (tisk 342)** čeká na 1. čtení: domácí násilí a zbavení rodičovské odpovědnosti, definice zájmu dítěte. Ochránce práv dětí ji podporuje se zásadními připomínkami, ČAK chce, aby vláda od novely ustoupila." },
+        { "id": "pst-10-372", "typ": "novy", "text": "**Nový poslanecký návrh novely SPOD (tisk 372):** čtyři nové rizikové faktory ohrožení dítěte a povinné případové konference. Vláda se vyjádří do 20. 12." },
+        { "id": "pst-10-371", "typ": "novy", "text": "**Nový návrh zákona o Komisi pro přezkum úmrtí dětí (tisk 371).** Stanovisko vlády do 20. 12." }
+      ],
+      "poznamka": "ODOK (eKLEP) blokuje automatické stahování a nemá veřejné vyhledávání, takže nová připomínková řízení zatím nejsou kompletně zmapovaná. Týdenní aktualizace bude procházet nejnovější materiály v ODOK."
+    }
+  ]
+}

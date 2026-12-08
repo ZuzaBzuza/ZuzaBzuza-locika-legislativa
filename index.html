@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sledovač legislativy – Centrum LOCIKA</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Sledovač legislativy</h1>
+        <p class="sub">Ochrana dětí před násilím · Centrum LOCIKA</p>
+      </div>
+      <div class="meta" id="meta"></div>
+    </div>
+    <nav class="wrap tabs" role="tablist">
+      <button role="tab" class="tab active" data-tab="navrhy" aria-selected="true">Návrhy a změny</button>
+      <button role="tab" class="tab" data-tab="tyden" aria-selected="false">Týdenní přehled</button>
+      <button role="tab" class="tab" data-tab="info" aria-selected="false">Jak to funguje</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="tab-navrhy" class="panel">
+      <form class="filters" id="filters" onsubmit="return false">
+        <input type="search" id="f-q" placeholder="Hledat (název, tisk, poslanec, téma…)" aria-label="Hledat">
+        <select id="f-zakon" aria-label="Zákon"><option value="">Všechny zákony</option></select>
+        <select id="f-sluzba" aria-label="Služba"><option value="">Všechny služby</option></select>
+        <select id="f-postoj" aria-label="Postoj LOCIKY"><option value="">Postoj LOCIKY: vše</option></select>
+        <select id="f-priorita" aria-label="Priorita"><option value="">Priorita: vše</option></select>
+        <select id="f-faze" aria-label="Fáze"><option value="">Všechny fáze</option></select>
+        <label class="chk"><input type="checkbox" id="f-okrajove"> i okrajové</label>
+        <select id="f-sort" aria-label="Řazení">
+          <option value="priorita">Řadit: priorita</option>
+          <option value="faze">Řadit: fáze</option>
+          <option value="podano">Řadit: nejnovější</option>
+        </select>
+      </form>
+      <p class="count" id="count"></p>
+      <div id="list"></div>
+    </section>
+
+    <section id="tab-tyden" class="panel" hidden></section>
+
+    <section id="tab-info" class="panel prose" hidden>
+      <h2>Jak to funguje</h2>
+      <p><strong>Každou neděli večer</strong> automatická úloha projde web Poslanecké sněmovny, Senátu, ODOK (eKLEP) a e-Sbírku. Doplní nové návrhy, změny ve fázi projednávání, připomínky a pozměňovací návrhy, přidá týdenní přehled a pošle upozornění e-mailem.</p>
+      <h3>Co je na kartě návrhu</h3>
+      <ul>
+        <li><strong>Shrnutí</strong> pro rychlou orientaci, <strong>detail</strong> s paragrafy po rozbalení.</li>
+        <li><strong>Připomínky</strong> (jen věcné, ne legislativně technické), rozdělené na <span class="badge pro">PRO</span> / <span class="badge proti">PROTI</span> návrhu, a samostatně, zda jdou <span class="deti pro">pro ochranu dětí</span> nebo <span class="deti proti">proti ní</span>.</li>
+        <li><strong>Pozměňovací návrhy</strong>: kdo, co chce, jak to odůvodňuje.</li>
+        <li><strong>Služby LOCIKY</strong>, kterých se návrh týká.</li>
+        <li>Odkazy na <strong>originální dokumenty</strong> (sněmovní tisk, ODOK, pozměňovací návrhy).</li>
+      </ul>
+      <h3>Postoj a priorita</h3>
+      <p>Postoj LOCIKY a prioritu vyplňuje tým v Google tabulce (odkaz nahoře). Na web se přenášejí jednou týdně v neděli. Dokud tým nevyplní, zobrazuje se šedě <em>návrh od Clauda</em>. Je to jen doporučení.</p>
+      <h3>Hodnocení „pro / proti ochraně dětí“</h3>
+      <p>Hodnocení dopadu na děti a klasifikaci připomínek připravuje AI (Claude) z textu dokumentů. Před použitím navenek, zejména v PR a lobbingu, je vždy ověřte v originálu.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    Data: psp.cz, senat.cz, odok.gov.cz, e-sbirka.gov.cz · Shrnutí a hodnocení připravuje Claude (AI), ověřujte v originálních dokumentech.
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

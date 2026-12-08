@@ -1,0 +1,24 @@
+{
+  "popis": "Tisky, které byly posouzeny a nejsou sledovány (týdenní aktualizace je znovu neposuzuje, pokud se nezmění jejich obsah, např. pozměňovacím návrhem k ochraně dětí).",
+  "tisky": {
+    "36": "Vzato zpět 8. 12. 2025 (výživné po rozvodu).",
+    "46": "Mezinárodní justiční spolupráce v trestních věcech – technické.",
+    "52": "Elektronické důkazy v trestním řízení – technické.",
+    "53": "Ochrana spotřebitele + OZ – spotřebitelské smlouvy.",
+    "88": "Dávka státní sociální pomoci – vyhlášeno (35/2026 Sb.).",
+    "100": "Veřejné opatrovnictví v obecním zřízení – dospělí.",
+    "104": "Školský zákon (mobilní telefony, předškolní vzdělávání) – okrajové, obdobné tisku 232.",
+    "112": "Státní sociální podpora (rodičovský příspěvek).",
+    "121": "Daně, SSP, nemocenské (rodinná politika).",
+    "124": "SSP – vyhlášeno (93/2026 Sb.).",
+    "144": "Cizinecký zákon – vyhlášeno (240/2026 Sb.).",
+    "162": "Anti-SLAPP (OSŘ) – netýká se dětí.",
+    "196": "Mezinárodní justiční spolupráce, Eurojust – technické.",
+    "198": "Státní sociální podpora – Senát.",
+    "207": "Trestněprávní ochrana životního prostředí (směrnice EU 2024/1203).",
+    "228": "Registry ve vzdělávání – technické.",
+    "295": "OZ (MPO) – netýká se rodinného práva.",
+    "297": "Policie – uzavírání provozoven s nebezpečnými výrobky.",
+    "376": "TZ + TŘ + silniční doprava – doprava."
+  }
+}

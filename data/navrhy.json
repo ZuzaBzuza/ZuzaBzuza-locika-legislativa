@@ -1,0 +1,1020 @@
+{
+  "aktualizovano": "2026-12-08",
+  "navrhy": [
+    {
+      "id": "pst-10-342",
+      "tisk": "342",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 89/2012 Sb., občanský zákoník, a některé další zákony",
+      "kratce": "Novela OZ: domácí násilí, zájem dítěte, úprava péče",
+      "zakony": [
+        "oz",
+        "zrs"
+      ],
+      "predkladatel": "Vláda (ministr spravedlnosti)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-10-20",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Připomínkové řízení ukončeno 24. 6. 2026, vláda schválila 12. 10. 2026 (usnesení č. 649/2026). Rozesláno jako tisk 342/0 dne 20. 10. 2026. Garanční výbor: ústavně-právní, zpravodajka Helena Válková. Zařazeno na pořad 37. schůze.",
+      "dalsi_krok": "1. čtení (možné od 31. 10. 2026, zařazeno na 37. schůzi od 24. 11. 2026)",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 342 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=342"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=342&CT1=0"
+        },
+        {
+          "label": "ODOK – materiál (PID KORNDUGFTG75)",
+          "url": "https://odok.gov.cz/portal/veklep/material/KORNDUGFTG75/"
+        },
+        {
+          "label": "ODOK – připomínky",
+          "url": "https://odok.gov.cz/portal/veklep/material/pripominky/KORNDUGFTG75/"
+        }
+      ],
+      "shrnuti": "Zjistí-li soud domácí násilí na dítěti nebo na druhém rodiči, musí zvážit zbavení rodičovské odpovědnosti. Návrh výslovně vymezuje „zájem dítěte“, umožňuje výjimečně neurčit rozsah péče jednoho z rodičů a posiluje právo dítěte být slyšeno. Zároveň zrychluje některá řízení (rozvod bez jednání, strop pro prozatímní rozhodnutí).",
+      "detail": [
+        "**Domácí násilí (§ 871 odst. 2 OZ):** dopustil-li se rodič domácího násilí vůči dítěti nebo druhému rodiči, soud musí zvážit, zda nejsou důvody pro zbavení rodičovské odpovědnosti. Nejde o automatické zbavení; výsledkem může být i jiné opatření, např. dohled.",
+        "**Zájem dítěte (§ 906 odst. 3 OZ):** demonstrativní výčet kritérií zájmu dítěte při rozhodování o péči, opřený o judikaturu ÚS a Obecný komentář č. 14 Výboru OSN pro práva dítěte.",
+        "**Neurčení rozsahu péče (§ 907 odst. 4 OZ):** soud může jednomu z rodičů výjimečně a dočasně neurčit rozsah péče (např. dítě kontakt odmítá nebo je jím traumatizováno). Ruší se pozastavení výkonu rodičovské odpovědnosti z důvodů na straně dítěte (§ 869 odst. 2).",
+        "**Participace dítěte:** jasnější poučovací povinnost rodičů vůči dítěti a povinnost soudu dítě slyšet; poučení o právu na opatrovníka (§ 469 odst. 4 ZŘS).",
+        "**Rychlost řízení:** konsenzuální rozvod bez nařízení jednání (jen bez nezletilých dětí; s dětmi se o poměrech dítěte jednání koná vždy); účinky prozatímního rozhodnutí o poměrech dítěte nejdéle 1 rok.",
+        "**Právní jistota:** poměry dítěte při rozvodu = péče a výživa."
+      ],
+      "sluzby": [
+        "poradna",
+        "rodice",
+        "dac",
+        "systemova"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Poprvé výslovně propojuje domácí násilí s rozhodováním o rodičovské odpovědnosti a definuje zájem dítěte. Riziko: zrušení pozastavení výkonu RO a nejasný institut „neurčení péče“ (kritizuje MPSV i ochránce)."
+      },
+      "pripominky": {
+        "stav": "Připomínkové řízení skončilo 24. 6. 2026. Shrnuty jsou připomínky ochránce práv dětí, MPSV a ČAK. Připomínky dalších míst (MŠMT – zásadní, MV, MZD, MMR, MF, MZE, KOM, VÚV, ČMKOS) zatím neanalyzovány.",
+        "velci_podporovatele": [
+          "Ochránce práv dětí (KVOP)"
+        ],
+        "velci_kritici": [
+          "Česká advokátní komora"
+        ],
+        "polozky": [
+          {
+            "kdo": "Ochránce práv dětí (KVOP)",
+            "postoj": "PRO",
+            "deti": "pro",
+            "zasadni": true,
+            "text": "Návrh celkově podporuje. Zásadní připomínky: (1) při neurčení rozsahu péče má soud vždy upravit alespoň nepřímý styk a právo na informace; (2) § 871 odst. 2 rozšířit na domácí násilí vůči jiné osobě ve společné domácnosti (např. sourozenci, prarodiči) a doplnit „jiné opatření k ochraně zájmu dítěte“; (3) zájem dítěte zakotvit jako obecné pravidlo (nový § 859a); (4) nad rámec: v § 452 ZŘS umožnit, aby soud zvláštním předběžným opatřením zároveň omezil styk rodiče s dítětem.",
+            "url": "https://odok.gov.cz/portal/services/download/attachment/KORNDVCM9C17/"
+          },
+          {
+            "kdo": "Ministerstvo práce a sociálních věcí",
+            "postoj": "SMÍŠENÝ",
+            "deti": "pro",
+            "zasadni": true,
+            "text": "Zásadně požaduje ponechat pozastavení výkonu rodičovské odpovědnosti (§ 869 odst. 2), protože neurčení péče ho plně nenahrazuje. Doporučuje rozšířit povinné posouzení zbavení RO i o těžkou závislost rodiče na návykových látkách, zájem dítěte definovat obecně a zkrátit lhůtu pro prozatímní rozhodnutí ze 3 měsíců na 30 dnů.",
+            "url": "https://odok.gov.cz/portal/services/download/attachment/ALBSDVCL2EQG/"
+          },
+          {
+            "kdo": "Česká advokátní komora",
+            "postoj": "PROTI",
+            "deti": "smíšené",
+            "zasadni": true,
+            "text": "Vyzývá předkladatele, aby od novely ustoupil: rozvodová novela (268/2025 Sb.) platí méně než půl roku. Cíle (ochrana před DN, zájem dítěte) podporuje, ale chce komplexní úpravu: specialisty na rozpoznání DN, expertní poradní skupinu pro soud, systémové řešení kolizního opatrovnictví, povinné vzdělávání OSPOD v DN, rodičovský plán a zákaz medializace sporů o děti. Zohlednění DN v § 871 podporuje.",
+            "url": "https://odok.gov.cz/portal/services/download/attachment/ALBSDVCBF6FG/"
+          }
+        ]
+      },
+      "pn": [],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "vysoká",
+      "claude_zduvodneni": "Přímo dopadá na klienty poradny a DAC (DN a úprava péče). Ke zvážení: podpořit připomínky ochránce (DN vůči jiné osobě v domácnosti, nepřímý styk, § 452 ZŘS) pozměňovacím návrhem.",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-372",
+      "tisk": "372",
+      "nazev": "Návrh poslanců Václava Pláteníka a Marie Krškové na vydání zákona, kterým se mění zákon č. 359/1999 Sb., o sociálně-právní ochraně dětí",
+      "kratce": "Novela SPOD: nové rizikové faktory, informační povinnost, povinné případové konference",
+      "zakony": [
+        "spod",
+        "ohrozene"
+      ],
+      "predkladatel": "Poslanci Václav Pláteník, Marie Kršková",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-11-16",
+      "faze": "čeká na stanovisko vlády",
+      "faze_detail": "Rozesláno jako tisk 372/0 dne 19. 11. 2026, vládě zasláno 20. 11. 2026. Navrhovatelé chtějí schválení už v 1. čtení (§ 90 odst. 2 JŘ).",
+      "dalsi_krok": "Stanovisko vlády do 20. 12. 2026, pak 1. čtení",
+      "stanovisko_vlady": "zatím nevydáno",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 372 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=372"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=372&CT1=0"
+        }
+      ],
+      "shrnuti": "Doplňuje do § 6 zákona o SPOD čtyři rizikové faktory, kvůli kterým se dítě považuje za ohrožené: závislost a duševní onemocnění pečující osoby, úmrtí sourozence z nejasných příčin a poškození novorozence návykovými látkami. Zavádí informační povinnost a pravidelné povinné případové konference u dětí v evidenci OSPOD. Nevytváří novou kategorii dětí.",
+      "detail": [
+        "**Nová písmena v § 6:** i) užívání návykové látky pečující osobou nepříznivě ovlivňuje péči; j) duševní onemocnění pečující osoby nepříznivě ovlivňuje péči; k) úmrtí sourozence s neurčenou příčinou nebo podezřením na podíl pečující osoby; l) novorozenec s poškozením zdraví v důsledku užívání návykové látky matkou v těhotenství.",
+        "Rozhoduje dopad na péči, ne samotná diagnóza či užívání. Léčba a spolupráce jsou ochranné faktory při vyhodnocení podle § 10 odst. 3 písm. c).",
+        "Nové skutečnosti se stávají předmětem **oznamovací povinnosti** subjektů podle § 10 odst. 4 (lékaři, školy…) ode dne účinnosti.",
+        "**§ 10b – informační povinnost** u každého dítěte vedeného v evidenci podle § 6; **§ 10c – pravidelná povinná případová konference** u vybraných skutečností.",
+        "Navazuje na návrh zákona o Komisi pro přezkum úmrtí dětí (tisk 371)."
+      ],
+      "sluzby": [
+        "poradna",
+        "dac",
+        "systemova"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Rozšiřuje okruh dětí, které systém zachytí (zejména kojenci a novorozenci), a zavádí povinnou koordinaci. Otázkou je kapacita OSPOD."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh – nešel připomínkovým řízením. Sledujeme stanovisko vlády (do 20. 12. 2026).",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "vysoká",
+      "claude_zduvodneni": "Klíčové pro systém ochrany ohrožených dětí; povinné případové konference se týkají spolupráce DAC a poradny s OSPOD. Ke zvážení: domácí násilí mezi rodiči jako rizikový faktor (není mezi novými písmeny).",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-371",
+      "tisk": "371",
+      "nazev": "Návrh poslance Václava Pláteníka na vydání zákona o Komisi pro přezkum úmrtí dětí a o změně zákona o zdravotních službách",
+      "kratce": "Komise pro přezkum úmrtí dětí",
+      "zakony": [
+        "ohrozene",
+        "jine"
+      ],
+      "predkladatel": "Poslanec Václav Pláteník",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-11-16",
+      "faze": "čeká na stanovisko vlády",
+      "faze_detail": "Rozesláno jako tisk 371/0 dne 19. 11. 2026, vládě zasláno 20. 11. 2026. Navrhovatel chce schválení už v 1. čtení.",
+      "dalsi_krok": "Stanovisko vlády do 20. 12. 2026, pak 1. čtení",
+      "stanovisko_vlady": "zatím nevydáno",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 371 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=371"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=371&CT1=0"
+        }
+      ],
+      "shrnuti": "Zřizuje nezávislou multioborovou Komisi pro přezkum úmrtí dětí se sekretariátem na Úřadu vlády. Komise přezkoumává úmrtí dětí, aby odhalila selhání systému a předcházela dalším úmrtím. Odpovídá doporučení ochránce práv dětí.",
+      "detail": [
+        "Nezávislý orgán, nelze jej řídit při posuzování případů; taxativní důvody odvolání členů.",
+        "Stálé jádro 13 členů (pediatrie, soudní lékařství, dětská psychiatrie, klinická psychologie, SPOD, sociální služby, pedagogika a prevence, policie, státní zastupitelství, justiční ochrana dětí, neonatologie/intenzivní medicína, právo dítěte) + přizvaní odborníci.",
+        "Nominace rozdělena mezi nezávislé subjekty (ochránce práv dětí, nejvyšší státní zástupce, odborná společnost, Asociace krajů).",
+        "Mění zákon o zdravotních službách (přístup ke zdravotnické dokumentaci)."
+      ],
+      "sluzby": [
+        "systemova",
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Systémové poučení z fatálních případů týrání a zanedbání."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh – nešel připomínkovým řízením.",
+        "velci_podporovatele": [
+          "Ochránce práv dětí (podle důvodové zprávy návrh odpovídá jeho doporučení)"
+        ],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "vysoká",
+      "claude_zduvodneni": "Dlouhodobé téma Iniciativy Dětství bez násilí; vhodné pro PR i lobbing (nominace NNO do komise?).",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-115",
+      "tisk": "115",
+      "nazev": "Návrh poslanců Andreje Babiše, Taťány Malé, Radka Vondráčka, Heleny Válkové, Borise Šťastného a Radima Fialy na vydání zákona, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, a zákon č. 45/2013 Sb., o obětech trestných činů",
+      "kratce": "Zanedbání povinné výživy znovu trestné + pozměňovací návrhy k dětskému certifikátu a promlčení",
+      "zakony": [
+        "tz",
+        "obeti",
+        "rejstrik"
+      ],
+      "predkladatel": "Poslanci A. Babiš, T. Malá, R. Vondráček, H. Válková, B. Šťastný, R. Fiala",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-02-18",
+      "faze": "schváleno Sněmovnou",
+      "faze_detail": "1. čtení 21. 4. 2026, ústavně-právní výbor doporučil schválit (115/2). 2. čtení 22.–23. 9. 2026, pozměňovací návrhy jako tisk 115/3, stanovisko garančního výboru 115/4. **3. čtení 4. 12. 2026: Sněmovna návrh schválila (usnesení č. 393).** Schválené znění se zpracovává.",
+      "dalsi_krok": "Postoupení Senátu. Které pozměňovací návrhy byly přijaty, doplníme po zveřejnění usnesení č. 393.",
+      "stanovisko_vlady": "souhlas (tisk 115/1)",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 115 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=115"
+        },
+        {
+          "label": "Text návrhu",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=115&CT1=0"
+        },
+        {
+          "label": "Pozměňovací návrhy (tisk 115/3)",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=115&CT1=3"
+        },
+        {
+          "label": "Stanovisko garančního výboru (115/4)",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=115&CT1=4"
+        }
+      ],
+      "shrnuti": "Úmyslné neplacení výživného má být znovu trestné, i když oprávněný (typicky dítě) nebyl vydán nebezpečí nouze. Reaguje na dekriminalizaci od 1. 1. 2026, po níž bylo propuštěno 302 odsouzených. K návrhu se navázala řada pozměňovacích návrhů: dětský certifikát, promlčení sexuálních trestných činů na dětech, digitální sexuální vykořisťování a lepší vymáhání výživného. Sněmovna návrh schválila 4. 12. 2026.",
+      "detail": [
+        "**Původní návrh:** zpřísnění § 196 TZ (zanedbání povinné výživy) – trestné bude úmyslné neplnění i vyhýbání se plnění, nedbalostní neplacení trestné nebude. Mění i zákon o obětech.",
+        "**Pozměňovací návrhy k dětskému certifikátu** (zákon o rejstříku trestů): rozšíření výčtu trestných činů, úprava pro mladistvé pachatele, ověřitelné výpisy („status list“), volba rozsahu výpisu. Viz níže.",
+        "**Promlčení:** návrhy, aby se do promlčecí doby nezapočítávala doba do 30 let věku oběti (místo 18), resp. nepromlčitelnost vraždy, znásilnění a obchodování s lidmi.",
+        "**Kauza Kajumi:** rozšíření kuplířství a postihu digitálního sexuálního vykořisťování, transpozice směrnice EU o obchodování s lidmi, peněžitá pomoc obětem i na psychoterapii."
+      ],
+      "sluzby": [
+        "ppi",
+        "dac",
+        "prevence",
+        "poradna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Výživné, delší promlčení sexuálních trestných činů na dětech a rozšíření dětského certifikátu posilují ochranu. U certifikátu ale některé návrhy rozsah informací pro zaměstnavatele zužují (Berki) nebo mění režim u mladistvých (Válková)."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh – nešel připomínkovým řízením. Vláda vyslovila souhlas.",
+        "velci_podporovatele": [
+          "Vláda (souhlasné stanovisko)"
+        ],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [
+        {
+          "cislo": "926",
+          "autor": "Barbora Urbanová, Adriana Chochelová",
+          "co": "Dětský certifikát – rozšíření výčtu trestných činů v § 9d odst. 1 písm. a) zákona o rejstříku trestů (např. svěření dítěte do moci jiného, kuplířství, dětská pornografie, svádění k pohlavnímu styku, mučení, celý § 168 obchodování s lidmi).",
+          "oduvodneni": "Odstranit mezery v pokrytí typově nebezpečných jednání vůči dětem a posílit preventivní funkci evidence.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269632",
+          "stav": "podán 22. 4. 2026"
+        },
+        {
+          "cislo": "924",
+          "autor": "Barbora Urbanová",
+          "co": "Promlčení: doba, po kterou byla oběť vybraných závažných trestných činů mladší 18 let, se nezapočítává až do jejích 30 let.",
+          "oduvodneni": "Oběti, zejména dětské, oznamují čin s velkým časovým odstupem (trauma, závislost na pachateli, tlak rodiny).",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269628",
+          "stav": "podán 22. 4. 2026"
+        },
+        {
+          "cislo": "927",
+          "autor": "Barbora Urbanová",
+          "co": "Nepromlčitelnost vraždy, znásilnění a obchodování s lidmi.",
+          "oduvodneni": "Povaha traumatu obětí sexuálního násilí (PTSD, vytěsnění) jim brání oznámit čin včas.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269634",
+          "stav": "podán 22. 4. 2026"
+        },
+        {
+          "cislo": "1718",
+          "autor": "Helena Válková",
+          "co": "Dětský certifikát – u dětí a mladistvých pachatelů jen na základě pozitivního rozhodnutí soudu (ne automaticky).",
+          "oduvodneni": "U mladistvých se prosazuje začlenění do společnosti; záznam má často doživotní dopad bez možnosti výmazu; u nedokončeného vývoje nelze předpokládat recidivu.",
+          "deti": "smíšené",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279432",
+          "stav": "podán 8. 9. 2026"
+        },
+        {
+          "cislo": "1928",
+          "autor": "Jan Berki",
+          "co": "Dětský certifikát – ověřitelné výpisy („status list“, QR kód): zaměstnavatel může průběžně ověřit, že se údaje nezměnily. Spuštění nejpozději 1. 7. 2027. Úprava účinnosti a vazba na zákon o ochraně veřejného zdraví (tábory, školy v přírodě).",
+          "oduvodneni": "Výpis jinak vypovídá jen ke dni vydání; průběžné ověření zvyšuje jistotu a snižuje potřebu opakovaně dokládat.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280398",
+          "stav": "podán 23. 9. 2026"
+        },
+        {
+          "cislo": "1931",
+          "autor": "Jan Berki",
+          "co": "Dětský certifikát – žadatel si může zvolit výpis jen s údaji z evidence pro práci s dětmi, bez celého rejstříku trestů.",
+          "oduvodneni": "Ochrana soukromí, zaměstnavatel nemá vidět nesouvisející záznamy (dopravní nehody, hospodářská trestná činnost).",
+          "deti": "smíšené",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280582",
+          "stav": "podán 23. 9. 2026"
+        },
+        {
+          "cislo": "1846",
+          "autor": "Kateřina Stojanová",
+          "co": "Peněžitá pomoc obětem obchodování s lidmi i na úhradu psychoterapie a dalších odborných služeb.",
+          "oduvodneni": "Náprava nemajetkové újmy obětí.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280278",
+          "stav": "podán 22. 9. 2026"
+        },
+        {
+          "cislo": "1919",
+          "autor": "Kateřina Stojanová",
+          "co": "Reakce na kauzu Kajumi – posílení ochrany obětí obchodování s lidmi, dokončení transpozice směrnice EU.",
+          "oduvodneni": "Omezit hrozbu pokuty pro ČR za opožděnou transpozici.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280355",
+          "stav": "podán 22. 9. 2026"
+        },
+        {
+          "cislo": "1506",
+          "autor": "Václav Pláteník",
+          "co": "Výživné má v exekuci přednost v celé zabavitelné části mzdy (nejen v polovině). Další PN Pláteníka: vymáhání zálohovaného výživného přes celní správu, odebrání zbrojního průkazu neplatičům.",
+          "oduvodneni": "Lepší výběr výživného.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=277812",
+          "stav": "podán 30. 6. 2026"
+        }
+      ],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "vysoká",
+      "claude_zduvodneni": "Schváleno Sněmovnou; v Senátu jde hlavně o finální podobu dětského certifikátu. Pro PR: promlčení sexuálních trestných činů na dětech.",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-216",
+      "tisk": "216",
+      "nazev": "Návrh poslanců Taťány Malé, Andreje Babiše, Borise Šťastného a Tomia Okamury na vydání zákona, kterým se mění zákon č. 40/2009 Sb., trestní zákoník",
+      "kratce": "Spiking (tajné podání drog) + pozměňovací návrhy k dětskému certifikátu",
+      "zakony": [
+        "tz",
+        "rejstrik"
+      ],
+      "predkladatel": "Poslanci T. Malá, A. Babiš, B. Šťastný, T. Okamura",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-06-04",
+      "faze": "3. čtení",
+      "faze_detail": "1. čtení 24. 9. 2026, ústavně-právní výbor doporučil schválit (216/2). 2. čtení 1. 12. 2026, pozměňovací návrhy jako tisk 216/3. Lhůta pro 3. čtení zkrácena na 7 dnů.",
+      "dalsi_krok": "3. čtení možné od 9. 12. 2026; ústavně-právní výbor projedná PN 10. 12. 2026",
+      "stanovisko_vlady": "",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 216 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=216"
+        },
+        {
+          "label": "Text návrhu",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=216&CT1=0"
+        },
+        {
+          "label": "Pozměňovací návrhy (tisk 216/3)",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=216&CT1=3"
+        }
+      ],
+      "shrnuti": "Nová skutková podstata pro „spiking“, tedy tajné podání návykové látky jiné osobě, typicky do nápoje, často jako příprava sexuálního násilí. Ve 2. čtení k návrhu přibyly pozměňovací návrhy k dětskému certifikátu: ověřitelné výpisy a povinnost pro stávající zaměstnance pracující s dětmi. O nich se rozhodne ve 3. čtení, které je možné od 9. 12. 2026.",
+      "detail": [
+        "**Původní návrh:** trestný čin neoprávněného podání návykové látky jiné osobě bez jejího vědomí; zpřesnění souvisejících skutkových podstat.",
+        "**Dětský certifikát (PN 2391 Válková, 2613 Urbanová, 2450 Berki):** ověřitelné výpisy pro práci s dětmi (status list), plná moc přes registr práv a povinností.",
+        "**Rozdíl Urbanová vs. Válková:** Urbanová chce, aby byl výpis pro práci s dětmi vždy ověřitelný (nerozhoduje o tom kontrolovaná osoba) a aby ho do 3 měsíců předložili i lidé, kteří s dětmi pracují už dnes.",
+        "**PN 2615 Brázdil:** trestněprávní ochrana sociálních pracovníků při šetření v domácnosti (a zdravotníků) i proti odvetným útokům."
+      ],
+      "sluzby": [
+        "prevence",
+        "dac",
+        "poradna",
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Ověřitelný dětský certifikát zvyšuje bezpečí v organizacích pracujících s dětmi. Varianta Urbanové je pro ochranu dětí silnější než varianta Válkové."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh – nešel připomínkovým řízením.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [
+        {
+          "cislo": "2391",
+          "autor": "Helena Válková",
+          "co": "Dětský certifikát – ověřitelné výpisy (status list) na žádost osoby; plná moc z registru práv a povinností.",
+          "oduvodneni": "Výpis vypovídá jen ke dni vydání; ověření zvyšuje jistotu příjemce a snižuje potřebu výpisy obnovovat.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282947",
+          "stav": "podán 24. 11. 2026"
+        },
+        {
+          "cislo": "2613",
+          "autor": "Barbora Urbanová",
+          "co": "Přebírá PN Válkové, ale výpis pro práci s dětmi je vždy ověřitelný a stávající pracovníci s dětmi ho předloží do 3 měsíců od spuštění ověřování.",
+          "oduvodneni": "Bez toho by průběžné ověřování bylo „ochranou jen na papíře“: rozhoduje kontrolovaná osoba a stávající pracovníci se neprověří. (Zbývá: zákon neukládá zaměstnavatelům povinnost ověřovat.)",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283631",
+          "stav": "podán 1. 12. 2026"
+        },
+        {
+          "cislo": "2450",
+          "autor": "Jan Berki",
+          "co": "Dětský certifikát – o 2 měsíce delší čas na přípravu.",
+          "oduvodneni": "Technická připravenost.",
+          "deti": "neutrální",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283078",
+          "stav": "podán 24. 11. 2026"
+        },
+        {
+          "cislo": "2615",
+          "autor": "Milan Brázdil",
+          "co": "Násilí proti zdravotníkovi nebo sociálnímu pracovníkovi při šetření v domácnosti (i odvetné) trestné jako násilí proti úřední osobě.",
+          "oduvodneni": "Útok může přerušit pomoc, kterou poskytují.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=283633",
+          "stav": "podán 1. 12. 2026"
+        }
+      ],
+      "claude_postoj": "připomínkujeme",
+      "claude_priorita": "vysoká",
+      "claude_zduvodneni": "Hlasování o dětském certifikátu může proběhnout už tento týden. Ke zvážení: podpořit variantu Urbanové (PN 2613) a povinnost zaměstnavatelů ověřovat.",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-173",
+      "tisk": "173",
+      "nazev": "Návrh poslanců Andreje Babiše, Tomia Okamury, Lucie Šafránkové a dalších na vydání zákona, kterým se mění zákon č. 40/2009 Sb., trestní zákoník",
+      "kratce": "Přísnější trest za týrání osoby žijící ve společném obydlí (a týrání zvířat)",
+      "zakony": [
+        "tz",
+        "rejstrik"
+      ],
+      "predkladatel": "Poslanci A. Babiš, T. Okamura, L. Šafránková, P. Macinka, B. Šťastný, T. Malá, R. Fiala, R. Vesecká, J. Hanzlíková",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-04-21",
+      "faze": "3. čtení",
+      "faze_detail": "1. čtení 30. 6. 2026, ústavně-právní výbor doporučil schválit (173/2). 2. čtení 23. 9. 2026, PN jako tisk 173/3, stanovisko výboru 173/4 (21. 10. 2026). Zařazeno na pořad 37. schůze.",
+      "dalsi_krok": "3. čtení (možné od 22. 10. 2026)",
+      "stanovisko_vlady": "souhlas (tisk 173/1)",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 173 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=173"
+        },
+        {
+          "label": "Text návrhu",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=173&CT1=0"
+        },
+        {
+          "label": "Pozměňovací návrhy (tisk 173/3)",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=173&CT1=3"
+        }
+      ],
+      "shrnuti": "Zvyšuje dolní hranici trestu za týrání osoby žijící ve společném obydlí (§ 199 TZ) ze 6 měsíců na 1 rok. Hlavně ale zpřísňuje postih týrání zvířat. I k tomuto tisku jsou podány pozměňovací návrhy k dětskému certifikátu.",
+      "detail": [
+        "**§ 199 odst. 1 TZ:** týrání osoby žijící ve společném obydlí – nově 1 rok až 4 léta (dosud 6 měsíců až 4 léta). Odkaz na programové prohlášení vlády: „zvýšení postihu násilí proti zranitelným skupinám, zejména seniorům, ženám a dětem“.",
+        "Týrání zvířat 1–3 roky, nový trestný čin usmrcení psa či kočky ze zavrženíhodné pohnutky.",
+        "**PN Válkové (1717, 1785, 1799):** výpisy pro práci s dětmi, výčet trestných činů pro evidenci dětského certifikátu, přechodná ustanovení. Přes 100 PN poslance Dvořáka k jednotlivým druhům zvířat."
+      ],
+      "sluzby": [
+        "poradna",
+        "dac",
+        "ppi"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Vyšší dolní sazba u domácího násilí. Efekt spíše symbolický; dětský certifikát v PN je podstatnější."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh – nešel připomínkovým řízením. Vláda vyslovila souhlas.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [
+        {
+          "cislo": "1785",
+          "autor": "Helena Válková",
+          "co": "Dětský certifikát – úprava výčtu trestných činů, které vedou k záznamu do evidence pro práci s dětmi.",
+          "oduvodneni": "Jde o závažné násilné a sexuální trestné činy s rizikem recidivy; záznam se neprovede jen při rozhodnutí soudu, že riziko nehrozí.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280092",
+          "stav": "podán 18. 9. 2026"
+        },
+        {
+          "cislo": "1717",
+          "autor": "Helena Válková",
+          "co": "Výpisy pro práci s dětmi – u dětí a mladistvých záznam jen na základě rozhodnutí soudu.",
+          "oduvodneni": "Obdobně jako PN 1718 k tisku 115.",
+          "deti": "smíšené",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279431",
+          "stav": "podán 8. 9. 2026"
+        }
+      ],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "střední",
+      "claude_zduvodneni": "Domácí násilí je jádrem práce LOCIKY, ale změna je hlavně symbolická. Sledovat, do kterého tisku se dětský certifikát nakonec „usadí“.",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-111",
+      "tisk": "111",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 40/2009 Sb., trestní zákoník, a další související zákony",
+      "kratce": "Obchodování s lidmi (transpozice EU), dětská pornografie, nezákonné osvojení",
+      "zakony": [
+        "tz",
+        "spod",
+        "eu"
+      ],
+      "predkladatel": "Vláda (ministr spravedlnosti)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-02-16",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Zařazeno na pořad 37. a 38. schůze. Garanční výbor ústavně-právní, zpravodaj Václav Pláteník.",
+      "dalsi_krok": "1. čtení",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 111 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=111"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=111&CT1=0"
+        },
+        {
+          "label": "ODOK – materiál (PID KORNDJZJHQ1E)",
+          "url": "https://odok.gov.cz/portal/veklep/material/KORNDJZJHQ1E/"
+        }
+      ],
+      "shrnuti": "Transpozice revidované směrnice EU o obchodování s lidmi (2024/1712). Mezi formy vykořisťování výslovně přibývá zneužívání náhradního mateřství, nezákonné osvojení a nucený sňatek. Návrh upravuje i trestné činy související s dětskou pornografií a svěřením dítěte za odměnu a mění zákon o SPOD. Poslankyně Malá k němu podala pozměňovací návrh k promlčení znásilnění a sexuálního útoku.",
+      "detail": [
+        "Nové formy vykořisťování v § 168 TZ: otěhotnění s odebráním dítěte, osvojení za účelem vykořisťování, sňatek za účelem vykořisťování.",
+        "Úprava § 169 (svěření dítěte do moci jiného) – svěření či přijetí dítěte za odměnu za účelem vytvoření rodinných vztahů.",
+        "Pornografie zobrazující dítě nebo intimní části těla dítěte; přitěžující okolnost, pokud bylo dítě obětí obchodování s lidmi.",
+        "Navazující změna zákona o SPOD (zprostředkování osvojení/péče za odměnu)."
+      ],
+      "sluzby": [
+        "ppi",
+        "dac",
+        "prevence"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Rozšiřuje trestněprávní ochranu dětí před vykořisťováním a sexuálním zneužíváním."
+      },
+      "pripominky": {
+        "stav": "Vládní návrh – připomínky v ODOK zatím neanalyzovány.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [
+        {
+          "cislo": "1947",
+          "autor": "Taťána Malá",
+          "co": "Úprava promlčení obchodování s lidmi, znásilnění a sexuálního útoku.",
+          "oduvodneni": "Navazuje na pravidlo, že u činů v § 34 odst. 3 písm. c) TZ běží promlčení až od 18 let oběti; reflektuje mezinárodní a unijní závazky v oblasti sexuálního zneužívání.",
+          "deti": "pro",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280660",
+          "stav": "podán 28. 9. 2026"
+        }
+      ],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "střední",
+      "claude_zduvodneni": "Relevantní pro PPI a DAC (sexuální vykořisťování dětí).",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-355",
+      "tisk": "355",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád)",
+      "kratce": "Trestní řád: videokonference při výslechu obětí, ochrana záznamů sexuálního násilí, odvolací řízení",
+      "zakony": [
+        "tr"
+      ],
+      "predkladatel": "Vláda (ministr spravedlnosti)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-10-30",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Rozesláno 30. 10. 2026, garanční výbor ústavně-právní, zpravodaj Libor Vondráček. Zařazeno na pořad 37. schůze.",
+      "dalsi_krok": "1. čtení (možné od 10. 11. 2026)",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 355 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=355"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=355&CT1=0"
+        },
+        {
+          "label": "ODOK – materiál (PID KORNDTLGYDBL)",
+          "url": "https://odok.gov.cz/portal/veklep/material/KORNDTLGYDBL/"
+        }
+      ],
+      "shrnuti": "Širší novela trestního řádu. Pro děti oběti jsou podstatné tři změny: výslech přes videokonferenci (bez kontaktu s obviněným), zákaz pořizovat kopie záznamů sexuálního násilí, obchodování s lidmi a domácího násilí při nahlížení do spisu a nová pravidla odvolacího řízení.",
+      "detail": [
+        "**Videokonference:** výslech oběti bez fyzické přítomnosti v soudní síni a bez kontaktu s obviněným; zdůvodněno ochranou zvlášť zranitelných obětí před sekundární viktimizací (čl. 17 směrnice 2012/29/EU).",
+        "**Nahlížení do spisu:** nelze pořídit kopii záznamu zachycujícího trestný čin proti lidské důstojnosti v sexuální oblasti, obchodování s lidmi za účelem sexuálního vykořisťování a domácí násilí (např. dětská pornografie, záznam znásilnění), jen jej přehrát.",
+        "**Odvolací řízení:** odvolací soud může za podmínek odsoudit i po zprošťujícím rozsudku (podnět advokacie)."
+      ],
+      "sluzby": [
+        "dac",
+        "ppi"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Videokonference a ochrana záznamů snižují riziko sekundární viktimizace dětí."
+      },
+      "pripominky": {
+        "stav": "Vládní návrh – připomínky v ODOK zatím neanalyzovány.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [
+        {
+          "cislo": "2253",
+          "autor": "Kateřina Stojanová",
+          "co": "Vypouští navrhovaný obecný zákaz závazných skutkových pokynů vyšších soudů v odvolacím a dovolacím řízení.",
+          "oduvodneni": "—",
+          "deti": "neutrální",
+          "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282295",
+          "stav": "podán 6. 11. 2026"
+        }
+      ],
+      "claude_postoj": "podporujeme",
+      "claude_priorita": "střední",
+      "claude_zduvodneni": "DAC: ověřit, jak se videokonference vztahuje k výslechu dětí v dětských výslechových místnostech.",
+      "okrajove": false
+    },
+    {
+      "id": "pst-10-61",
+      "tisk": "61",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 218/2003 Sb., o soudnictví ve věcech mládeže",
+      "kratce": "Soudnictví mládeže: přezkum vazby mladistvých (rozsudek ESLP Spišák)",
+      "zakony": [
+        "mladez"
+      ],
+      "predkladatel": "Vláda (ministr spravedlnosti)",
+      "predkladatel_typ": "vláda",
+      "podano": "2025-12-11",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Rozesláno 12. 12. 2025, garanční výbor ústavně-právní, zpravodajka Renata Vesecká. Zařazeno na pořad 37. schůze.",
+      "dalsi_krok": "1. čtení",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 61 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=61"
+        },
+        {
+          "label": "Text návrhu a důvodová zpráva",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=61&CT1=0"
+        }
+      ],
+      "shrnuti": "Zavádí pravidelný přezkum vazby mladistvých každé 3 měsíce, stejně jako u dospělých. Reaguje na rozsudek ESLP Spišák proti ČR (2024), podle kterého jsou mladiství ve vazbě diskriminováni.",
+      "detail": [
+        "Odstraňuje nerovné zacházení s mladistvými ve vazbě pro zvlášť závažná provinění (přezkum až po uplynutí maximální doby vazby)."
+      ],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "posiluje",
+        "text": "Práva dětí v konfliktu se zákonem."
+      },
+      "pripominky": {
+        "stav": "Vládní návrh – připomínky v ODOK zatím neanalyzovány.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Netýká se služeb LOCIKY, jde o práva dětí obecně.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-329",
+      "tisk": "329",
+      "nazev": "Senátní návrh zákona, kterým se mění zákon č. 40/2009 Sb., trestní zákoník",
+      "kratce": "Nepromlčitelnost vraždy",
+      "zakony": [
+        "tz"
+      ],
+      "predkladatel": "Senát",
+      "predkladatel_typ": "Senát",
+      "podano": "2026-10-01",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Vláda vyslovila souhlas (329/1). Garanční výbor ústavně-právní, zpravodajka Renata Vesecká.",
+      "dalsi_krok": "1. čtení (možné od 6. 11. 2026)",
+      "stanovisko_vlady": "souhlas (tisk 329/1)",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 329 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=329"
+        },
+        {
+          "label": "Text návrhu",
+          "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=329&CT1=0"
+        }
+      ],
+      "shrnuti": "Trestní odpovědnost za vraždu se nebude promlčovat. Jde o pokračování prodlužování promlčecích dob z let 2020 a 2025.",
+      "detail": [
+        "Nové písm. d) v § 35 TZ; zrušení zvláštní promlčecí doby vraždy v § 34."
+      ],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Netýká se specificky dětí. Souvisí s PN ke znásilnění a promlčení u dětských obětí (tisk 115, 111)."
+      },
+      "pripominky": {
+        "stav": "Senátní návrh.",
+        "velci_podporovatele": [
+          "Vláda (souhlas)"
+        ],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Okrajové; sledovat, zda se k němu nepřipojí PN k promlčení sexuálních trestných činů na dětech.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-294",
+      "tisk": "294",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 89/2012 Sb., občanský zákoník, a některé další zákony v souvislosti s veřejným opatrovnictvím",
+      "kratce": "Veřejné opatrovnictví",
+      "zakony": [
+        "oz",
+        "jine"
+      ],
+      "predkladatel": "Vláda (ministr spravedlnosti)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-09-03",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Garanční výbor ústavně-právní, zpravodajka Eva Decroix.",
+      "dalsi_krok": "1. čtení",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 294 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=294"
+        }
+      ],
+      "shrnuti": "Změny veřejného opatrovnictví, zejména dospělých. Obsah z pohledu dětí zatím neanalyzován.",
+      "detail": [],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Zatím neanalyzováno."
+      },
+      "pripominky": {
+        "stav": "Zatím neanalyzováno.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Pravděpodobně okrajové, ověřím obsah.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-354",
+      "tisk": "354",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 561/2004 Sb., školský zákon, a další související zákony",
+      "kratce": "Vládní novela školského zákona",
+      "zakony": [
+        "skolsky"
+      ],
+      "predkladatel": "Vláda (ministr školství)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-10-30",
+      "faze": "výbory (po 1. čtení)",
+      "faze_detail": "1. čtení 2. 12. 2026, přikázáno výborům; školský výbor vydal procedurální usnesení (354/1).",
+      "dalsi_krok": "Projednání ve výborech, 2. čtení možné od 1. 2. 2027",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 354 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=354"
+        }
+      ],
+      "shrnuti": "Novela školského zákona. Obsah z pohledu prevence násilí a ochrany dětí ve školách zatím neanalyzován.",
+      "detail": [],
+      "sluzby": [
+        "prevence"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Zatím neanalyzováno."
+      },
+      "pripominky": {
+        "stav": "Zatím neanalyzováno.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Ověřím, zda se týká prevence rizikového chování a školních poradenských pracovišť.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-232",
+      "tisk": "232",
+      "nazev": "Návrh poslanců Andreje Babiše a Roberta Plagy na vydání zákona, kterým se mění zákon č. 561/2004 Sb., školský zákon",
+      "kratce": "Školský zákon: mobilní telefony ve školách",
+      "zakony": [
+        "skolsky"
+      ],
+      "predkladatel": "Poslanci A. Babiš, R. Plaga",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-06-18",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Vláda vyslovila souhlas (232/1, 22. 7. 2026). Předseda Sněmovny navrhl přikázat školskému výboru, zpravodaj Petr Kowanda. Zařazeno na pořad 37. schůze. Už podány PN Jana Berkiho a dalších (výjimky školním řádem, komunikace se zákonnými zástupci).",
+      "dalsi_krok": "1. čtení na 37. schůzi",
+      "stanovisko_vlady": "souhlas (tisk 232/1)",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 232 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=232"
+        }
+      ],
+      "shrnuti": "Omezení mobilních telefonů ve školách. Okrajově souvisí s online bezpečím dětí a s dostupností pomoci, například chatu.",
+      "detail": [],
+      "sluzby": [
+        "prevence",
+        "chat"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Ověřit, zda zákaz nebrání dětem kontaktovat pomoc."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Pro chat Dětství bez násilí: ověřit výjimky pro kontakt s pomocí.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-125",
+      "tisk": "125",
+      "nazev": "Návrh poslanců Aleše Juchelky a Jany Pastuchové na vydání zákona, kterým se mění zákon č. 108/2006 Sb., o sociálních službách, a další související zákony",
+      "kratce": "Sociální služby: odklad přesunu agendy příspěvku na péči na ÚSSZ",
+      "zakony": [
+        "socsluzby"
+      ],
+      "predkladatel": "Poslanci A. Juchelka, J. Pastuchová",
+      "predkladatel_typ": "poslanci",
+      "podano": "2026-03-04",
+      "faze": "vyhlášeno – čeká na účinnost",
+      "faze_detail": "Sněmovna 15. 5. 2026, Senát 27. 5. 2026, prezident podepsal 5. 6. 2026. Vyhlášeno 10. 6. 2026 jako zákon č. 92/2026 Sb.",
+      "dalsi_krok": "Ověřit datum účinnosti v e-Sbírce, pak sledování ukončit",
+      "stanovisko_vlady": "",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 125 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=125"
+        },
+        {
+          "label": "Zákon č. 92/2026 Sb. (e-Sbírka)",
+          "url": "https://www.e-sbirka.cz/sb/2026/92"
+        }
+      ],
+      "shrnuti": "Odkládá přesun příspěvku na péči a dávek pro osoby se zdravotním postižením z Úřadu práce na ČSSZ. PN se týkaly výše příspěvku na péči. Pro služby LOCIKY okrajové.",
+      "detail": [],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Netýká se ochrany dětí před násilím."
+      },
+      "pripominky": {
+        "stav": "Poslanecký návrh.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Sledujeme jen proto, že mění zákon o sociálních službách.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-321",
+      "tisk": "321",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 167/1998 Sb., o návykových látkách, a některé další zákony",
+      "kratce": "Návykové látky",
+      "zakony": [
+        "jine"
+      ],
+      "predkladatel": "Vláda",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-09-29",
+      "faze": "výbory (po 1. čtení)",
+      "faze_detail": "1. čtení 1. 12. 2026, lhůta pro výbory 30 dní (zdravotní, školský, rozpočtový).",
+      "dalsi_krok": "Výbory, 2. čtení možné od 1. 1. 2027",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 321 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=321"
+        }
+      ],
+      "shrnuti": "Regulace návykových látek. Obsah z pohledu ochrany dětí zatím neanalyzován (dostupnost pro nezletilé?).",
+      "detail": [],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Zatím neanalyzováno."
+      },
+      "pripominky": {
+        "stav": "Zatím neanalyzováno.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Okrajové.",
+      "okrajove": true
+    },
+    {
+      "id": "pst-10-363",
+      "tisk": "363",
+      "nazev": "Vládní návrh zákona, kterým se mění zákon č. 141/1961 Sb., trestní řád, a některé další zákony",
+      "kratce": "Trestní řád: konfiskace majetku (směrnice EU 2024/1260)",
+      "zakony": [
+        "tr",
+        "eu"
+      ],
+      "predkladatel": "Vláda (ministr vnitra)",
+      "predkladatel_typ": "vláda",
+      "podano": "2026-11-10",
+      "faze": "čeká na 1. čtení",
+      "faze_detail": "Garanční výbor ústavně-právní, zpravodaj Marek Benda.",
+      "dalsi_krok": "1. čtení (možné od 21. 11. 2026)",
+      "stanovisko_vlady": "vládní návrh",
+      "odkazy": [
+        {
+          "label": "Sněmovní tisk 363 – průběh",
+          "url": "https://www.psp.cz/sqw/historie.sqw?o=10&T=363"
+        }
+      ],
+      "shrnuti": "Transpozice konfiskační směrnice EU, jde o odčerpání výnosů z trestné činnosti. Ochrany dětí se týká jen okrajově, například výnosů z obchodování s lidmi.",
+      "detail": [],
+      "sluzby": [
+        "zadna"
+      ],
+      "dopad_deti": {
+        "hodnoceni": "neutrální",
+        "text": "Okrajové."
+      },
+      "pripominky": {
+        "stav": "Zatím neanalyzováno.",
+        "velci_podporovatele": [],
+        "velci_kritici": [],
+        "polozky": []
+      },
+      "pn": [],
+      "claude_postoj": "neutrální",
+      "claude_priorita": "nízká",
+      "claude_zduvodneni": "Okrajové – mění trestní řád.",
+      "okrajove": true
+    }
+  ]
+}
