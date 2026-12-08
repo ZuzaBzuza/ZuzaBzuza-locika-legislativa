@@ -3,6 +3,10 @@
 
   const state = { navrhy: [], cis: null, postoje: {}, tydny: [], meta: {} };
   const $ = (s) => document.querySelector(s);
+  const FAV_KEY = 'locika-oblibene';
+  let fav = new Set();
+  try { fav = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch (e) { fav = new Set(); }
+  function saveFav() { try { localStorage.setItem(FAV_KEY, JSON.stringify([...fav])); } catch (e) { /* prohlížeč neukládá */ } }
 
   // Pořadí fází pro ukazatel průběhu (zjednodušené kroky)
   const KROKY = ['Připomínky', 'Vláda', '1. čtení', 'Výbory', '2. čtení', '3. čtení', 'Senát', 'Prezident', 'Sbírka', 'Účinnost'];
@@ -81,18 +85,22 @@
     const p = new URLSearchParams();
     F.forEach((k) => { const v = $('#f-' + k).value; if (v) p.set(k, v); });
     if ($('#f-okrajove').checked) p.set('okrajove', '1');
+    if ($('#f-oblibene').checked) p.set('oblibene', '1');
     history.replaceState(null, '', p.toString() ? '#' + p.toString() : location.pathname);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
     F.forEach((k) => { if (p.get(k)) $('#f-' + k).value = p.get(k); });
     $('#f-okrajove').checked = p.get('okrajove') === '1';
+    $('#f-oblibene').checked = p.get('oblibene') === '1';
   }
 
   function matches(n) {
     const q = $('#f-q').value.trim().toLowerCase();
     const z = $('#f-zakon').value, s = $('#f-sluzba').value, po = $('#f-postoj').value, pr = $('#f-priorita').value, fa = $('#f-faze').value;
-    if (!$('#f-okrajove').checked && n.okrajove && !z && !s && !q) return false;
+    const jenFav = $('#f-oblibene').checked;
+    if (jenFav && !fav.has(n.id)) return false;
+    if (!jenFav && !$('#f-okrajove').checked && n.okrajove && !z && !s && !q) return false;
     if (z && !n.zakony.includes(z)) return false;
     if (s && !n.sluzby.includes(s)) return false;
     if (fa && n.faze !== fa) return false;
@@ -120,7 +128,7 @@
     const hidden = state.navrhy.filter((n) => n.okrajove).length;
     $('#count').textContent = 'Zobrazeno ' + list.length + ' z ' + state.navrhy.length + ' návrhů' +
       (!$('#f-okrajove').checked && hidden ? ' · okrajové návrhy jsou skryté' : '');
-    $('#list').innerHTML = list.length ? list.map(card).join('') : '<p class="empty">Žádný návrh neodpovídá filtrům.</p>';
+    $('#list').innerHTML = list.length ? list.map(card).join('') : '<p class="empty">' + ($('#f-oblibene').checked && !fav.size ? 'Zatím nemáte žádné oblíbené návrhy. Označte je hvězdičkou ☆ u návrhu.' : 'Žádný návrh neodpovídá filtrům.') + '</p>';
   }
 
   function svcName(id) { const s = state.cis.sluzby.find((x) => x.id === id); return s ? s.nazev : id; }
@@ -145,7 +153,7 @@
     const tiskLink = n.tisk ? '<a href="https://www.psp.cz/sqw/historie.sqw?o=10&T=' + encodeURIComponent(n.tisk) + '" target="_blank" rel="noopener">Sněmovní tisk ' + esc(n.tisk) + '</a> · ' : '';
     return '<article class="card' + (n.okrajove ? ' okrajove' : '') + '" id="' + esc(n.id) + '">' +
       '<div class="card-head"><div>' +
-        '<h3>' + esc(n.kratce) + '</h3>' +
+        '<h3><button type="button" class="star' + (fav.has(n.id) ? ' on' : '') + '" data-fav="' + esc(n.id) + '" aria-pressed="' + fav.has(n.id) + '" title="' + (fav.has(n.id) ? 'Odebrat z oblíbených' : 'Přidat do oblíbených') + '">' + (fav.has(n.id) ? '★' : '☆') + '</button>' + esc(n.kratce) + '</h3>' +
         '<div class="tisk">' + tiskLink + esc(n.predkladatel) + (n.podano ? ' · předloženo ' + esc(fmtDate(n.podano)) : '') + '</div>' +
       '</div><div class="side">' + postoj + prio + '</div></div>' +
       progress(n) +
@@ -213,10 +221,22 @@
   }
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
   document.addEventListener('click', (e) => {
+    const s = e.target.closest('[data-fav]');
+    if (s) {
+      const id = s.dataset.fav;
+      if (fav.has(id)) fav.delete(id); else fav.add(id);
+      saveFav();
+      const on = fav.has(id);
+      s.classList.toggle('on', on); s.textContent = on ? '★' : '☆'; s.setAttribute('aria-pressed', on);
+      s.title = on ? 'Odebrat z oblíbených' : 'Přidat do oblíbených';
+      if ($('#f-oblibene').checked && !on) render();
+      return;
+    }
     const j = e.target.closest('[data-jump]');
     if (!j) return;
     e.preventDefault();
     ['q', 'zakon', 'sluzba', 'postoj', 'priorita', 'faze'].forEach((k) => { $('#f-' + k).value = ''; });
+    $('#f-oblibene').checked = false;
     $('#f-okrajove').checked = true; render(); showTab('navrhy');
     const el = document.getElementById(j.dataset.jump);
     if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1700); }

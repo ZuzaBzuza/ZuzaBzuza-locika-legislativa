@@ -131,3 +131,8 @@ summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .side { flex-direction: row; align-items: center; flex-wrap: wrap; }
   .meta { text-align: left; }
 }
+
+.star { border: 0; background: none; font-size: 20px; line-height: 1; color: #b9bcc2; cursor: pointer; padding: 0 6px 0 0; vertical-align: -1px; }
+.star:hover { color: #d9a400; }
+.star.on { color: #e0a800; }
+.star:focus-visible { outline: 2px solid var(--accent); border-radius: 4px; }
