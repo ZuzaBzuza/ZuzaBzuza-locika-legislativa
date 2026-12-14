@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-08",
+  "aktualizovano": "2026-12-14",
   "navrhy": [
     {
       "id": "pst-10-342",
@@ -119,6 +119,10 @@
         {
           "label": "Text návrhu a důvodová zpráva",
           "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=372&CT1=0"
+        },
+        {
+          "label": "ODOK – materiál (PID ALBSE24EAE8B)",
+          "url": "https://odok.gov.cz/portal/veklep/material/ALBSE24EAE8B/"
         }
       ],
       "shrnuti": "Doplňuje do § 6 zákona o SPOD čtyři rizikové faktory, kvůli kterým se dítě považuje za ohrožené: závislost a duševní onemocnění pečující osoby, úmrtí sourozence z nejasných příčin a poškození novorozence návykovými látkami. Zavádí informační povinnost a pravidelné povinné případové konference u dětí v evidenci OSPOD. Nevytváří novou kategorii dětí.",
@@ -174,6 +178,10 @@
         {
           "label": "Text návrhu a důvodová zpráva",
           "url": "https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=371&CT1=0"
+        },
+        {
+          "label": "ODOK – materiál (PID ALBSE2598A5E)",
+          "url": "https://odok.gov.cz/portal/veklep/material/ALBSE2598A5E/"
         }
       ],
       "shrnuti": "Zřizuje nezávislou multioborovou Komisi pro přezkum úmrtí dětí se sekretariátem na Úřadu vlády. Komise přezkoumává úmrtí dětí, aby odhalila selhání systému a předcházela dalším úmrtím. Odpovídá doporučení ochránce práv dětí.",
@@ -218,9 +226,9 @@
       "predkladatel": "Poslanci A. Babiš, T. Malá, R. Vondráček, H. Válková, B. Šťastný, R. Fiala",
       "predkladatel_typ": "poslanci",
       "podano": "2026-02-18",
-      "faze": "schváleno Sněmovnou",
-      "faze_detail": "1. čtení 21. 4. 2026, ústavně-právní výbor doporučil schválit (115/2). 2. čtení 22.–23. 9. 2026, pozměňovací návrhy jako tisk 115/3, stanovisko garančního výboru 115/4. **3. čtení 4. 12. 2026: Sněmovna návrh schválila (usnesení č. 393).** Schválené znění se zpracovává.",
-      "dalsi_krok": "Postoupení Senátu. Které pozměňovací návrhy byly přijaty, doplníme po zveřejnění usnesení č. 393.",
+      "faze": "Senát",
+      "faze_detail": "1. čtení 21. 4. 2026, ústavně-právní výbor doporučil schválit (115/2). 2. čtení 22.–23. 9. 2026, pozměňovací návrhy jako tisk 115/3, stanovisko garančního výboru 115/4. **3. čtení 4. 12. 2026: Sněmovna návrh schválila (usnesení č. 393).** Zákon doručen Senátu 11. 12. 2026 (Senát má 30 dnů, tj. do 10. 1. 2027). Které PN byly přijaty, zjistit z usnesení č. 393 (ověřit).",
+      "dalsi_krok": "Projednání v Senátu (lhůta do 10. 1. 2027); přijaté PN doplnit po ověření usnesení č. 393",
       "stanovisko_vlady": "souhlas (tisk 115/1)",
       "odkazy": [
         {
